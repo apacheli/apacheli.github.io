@@ -35,7 +35,7 @@ rangeResult.oninput = () => {
   if (!/^\d+$/.test(rangeResult.value)) {
     return;
   }
-  const value = Math.min(1024, Number(rangeResult.value));
+  const value = Math.min(256, Number(rangeResult.value));
   if (value < 4) {
     return;
   }

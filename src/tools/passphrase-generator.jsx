@@ -1,4 +1,3 @@
-import { renderMarkdown } from "../components/markdown.jsx";
 import { Container, Range, Result, Row } from "../components/tool.jsx";
 
 export const meta = {
@@ -13,9 +12,6 @@ export default () => (
   <>
     <Container>
       <h1>Passphrase Generator</h1>
-      <div class="markdown">
-        {renderMarkdown("> [!warning] This tool is in beta, but it should work for most use cases.")}
-      </div>
       <Result id="result" placeholder="placeholder" />
       <Range id="range" min={1} max={16} value={4} />
       <Row>

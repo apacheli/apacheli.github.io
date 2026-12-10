@@ -9,20 +9,20 @@
         "highlight.js": "^11.12.0",
       },
       "devDependencies": {
-        "@types/bun": "^1.4.4",
+        "@types/bun": "^1.4.5",
       },
     },
   },
   "packages": {
-    "@apacheli/jsx": ["@apacheli/jsx@github:apacheli/jsx#12f09ce", {}, "apacheli-jsx-12f09ce", "sha512-nEfKjnEn0xigQRnlhoiUODlUPbwGNmcWw+sH4UeuNqz/vBuMVdRP6qeay+oxPPUNqeaoYjgAwcI3XA2YxgY4Qg=="],
+    "@apacheli/jsx": ["@apacheli/jsx@github:apacheli/jsx#6b7f999", {}, "apacheli-jsx-6b7f999", "sha512-wcAb6LoUDljiXr6Uk/TJCxxdR07XY6blQX+8/Y1HnN07xK0r0PVP3/0GmPrx9rF9k75JuIrETK+Wp6zromLvtA=="],
 
-    "@types/bun": ["@types/bun@1.4.4", "", { "dependencies": { "bun-types": "1.4.4" } }, "sha512-9wkRDXUXK124pEnAutE6n/l18j+i9GC5IAHK8TmX/2nlySETmky0OU6yL5U8pW1AoKh++AN9auDCr647BfurjQ=="],
+    "@types/bun": ["@types/bun@1.4.5", "", { "dependencies": { "bun-types": "1.4.5" } }, "sha512-DpgwNI9z0L1S0gtb45QLCWgwCUcMLnsHYMJHQvpNj7erGiCGBvpggltAIeARrtobNMKMuy0UP7i56tKKgwFs/Q=="],
 
-    "@types/node": ["@types/node@26.6.5", "", { "dependencies": { "undici-types": "~8.9.0" } }, "sha512-uMzsv9stDdofIZBx4UGh4Z9ZgXnGC9seRDscilBcTHAeOFk67MZg/k9bWVfO+bk4qZmG+l52hRnLwUiH2LnJTg=="],
+    "@types/node": ["@types/node@26.6.11", "", { "dependencies": { "undici-types": "~8.9.0" } }, "sha512-uUyQ2XLEz+EXh34lmS3GhKrkqn/8FU7KUiKRpk347At2bmnMVWss45yz8b4FG/tUtmV1tV/+TVkITItPROyeeQ=="],
 
-    "bluejay": ["bluejay@github:apacheli/bluejay#ffde101", { "peerDependencies": { "@apacheli/jsx": "https://github.com/apacheli/jsx", "lightningcss": "^1.33.0" }, "bin": "./lib/bin.js" }, "apacheli-bluejay-ffde101", "sha512-HQFdwNlFuMJO882dVEeMbgjmtXzWuRdeANIb8kF5/x8sDLOlDDNl1vVbVlvYMCNJCopHaMCZ0uD5M8xZAauzVw=="],
+    "bluejay": ["bluejay@github:apacheli/bluejay#52f2257", { "peerDependencies": { "@apacheli/jsx": "https://github.com/apacheli/jsx", "lightningcss": "^1.33.0" }, "bin": "./lib/bin.js" }, "apacheli-bluejay-52f2257", "sha512-O+dmlcqegu/wW2J04qvh6ZE+Q3gG0cW0QsaIM572koMETkCL0pFbDkEfYWWYVH/QWDXfj35mtXLEYq+RKs8kYw=="],
 
-    "bun-types": ["bun-types@1.4.4", "", { "dependencies": { "@types/node": "*", "undici-types": "*" } }, "sha512-yjrJh5oGX7mMPKGd19YXyIjmEuj4G4zNC30bs7PM9Az7NQ3ndF3j6hbeRdvJTRQEhJ/FYQwW0a2moweEi2hMxQ=="],
+    "bun-types": ["bun-types@1.4.5", "", { "dependencies": { "@types/node": "*", "undici-types": "*" } }, "sha512-ECHn+9dhL3wv0G6u0+7dQvrnaimXiRDxxerYBmhTaLyJEEuvTPWk2Fye3XIf5Y++JIIiHKfQw4Z7V5D8KuiXbg=="],
 
     "detect-libc": ["detect-libc@2.1.2", "", {}, "sha512-Btj2BOOO83o3WyH59e8MgXsxEQVcarkUOpEYrubB0urwnN10yQ364rsiByU11nZlqWYZm05i/of7io4mzihBtQ=="],
 
@@ -52,8 +52,6 @@
 
     "lightningcss-win32-x64-msvc": ["lightningcss-win32-x64-msvc@1.33.0", "", { "os": "win32", "cpu": "x64" }, "sha512-OlEICDx/Xl0FqSp4bry8zFnCvGpig3Gl4gCquvYwHuqJKEC1+n9NgDniFvqHGmMv1ZkqDJrDqKKSykTDX+ehuA=="],
 
-    "undici-types": ["undici-types@8.12.3", "", {}, "sha512-EXE4ydL3S76dFb27UFjNVZHTyv/TLdATj/KUe29ptdcg6qXL48J2tZ3126E5kICj5jn781OR+XlVH1N6Mz8jbA=="],
-
-    "@types/node/undici-types": ["undici-types@8.9.0", "", {}, "sha512-KTDyRTYX8sWmKXAikPHHSyc63CRPETMctyjKFupcC6OBLXT3xsN0e9aF7m+mIXutFWpUXuedtowG7iLOzp0kQg=="],
+    "undici-types": ["undici-types@8.9.0", "", {}, "sha512-KTDyRTYX8sWmKXAikPHHSyc63CRPETMctyjKFupcC6OBLXT3xsN0e9aF7m+mIXutFWpUXuedtowG7iLOzp0kQg=="],
   }
 }
