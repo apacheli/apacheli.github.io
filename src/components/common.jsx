@@ -1,3 +1,4 @@
+import { Raw } from "@apacheli/jsx";
 import { ExternalLink, Link } from "../components/markdown.jsx";
 import icons from "./icons.jsx";
 
@@ -28,6 +29,48 @@ const FileCard = ({ file, icon }) => {
   );
 };
 
+const ComponentEmbed = (ctx) => ({
+  component: {
+    type: 17,
+    accent_color: 0x00c0ff,
+    components: [
+      {
+        type: 9,
+        components: [
+          {
+            type: 10,
+            content: `# ${ctx.file.meta?.title ?? "No Title"}\n${ctx.file.meta?.description ?? ""}`,
+          },
+        ],
+        accessory: {
+          type: 11,
+          media: {
+            url: `${Bun.env.BLUEJAY_URL}/favicon.png`,
+          },
+        },
+      },
+      { type: 14 },
+      {
+        type: 1,
+        components: [
+          {
+            type: 2,
+            style: 5,
+            label: "Sponsor Me",
+            url: "https://github.com/sponsors/apacheli",
+          },
+          {
+            type: 2,
+            style: 5,
+            label: "My Discord",
+            url: `${Bun.env.BLUEJAY_URL}/discord`,
+          },
+        ],
+      },
+    ],
+  },
+});
+
 const CommonHead = ({ ctx, children }) => (
   <head>
     <meta charset="utf-8" />
@@ -39,6 +82,9 @@ const CommonHead = ({ ctx, children }) => (
     <meta name="theme-color" content="#00c0ff" />
     <meta property="og:image" content={`${Bun.env.BLUEJAY_URL}/favicon.png`} />
     <meta property="og:type" content="rich" />
+    <script id="discord:component-embed" type="application/json">
+      <Raw>{JSON.stringify(ComponentEmbed(ctx))}</Raw>
+    </script>
     {children}
   </head>
 );
