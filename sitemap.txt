@@ -39,6 +39,7 @@ https://apache.li/blog/bun's-new-markdown-parser-is-awesome.html
 https://apache.li/blog/cool-tech-i-used-in-2025.html
 https://apache.li/blog/my-nostalgia-for-adobe-flash.html
 https://apache.li/blog/what-i-learned-in-2024.html
+https://apache.li/CNAME
 https://apache.li/contact.html
 https://apache.li/favicon.png
 https://apache.li/index.html
