@@ -23,23 +23,37 @@ input[type="text"]:focus {
   gap: 1rem;
 }
 
-.container {
+.container,
+.result,
+.value-input {
   background-color: var(--background-dim-1);
   border: var(--border);
   border-radius: 1rem;
   overflow: auto;
-  padding: 0 1rem;
+}
+
+.container {
+  padding: 1rem;
+}
+
+.container > :first-child {
+  margin-top: 0;
+}
+
+.container > :last-child {
+  margin-bottom: 0;
 }
 
 .result {
   font-family: var(--font-code);
   font-size: 175%;
+  padding: 0 1rem;
   overflow: auto;
   width: 100%;
   white-space: nowrap;
 }
 
-.result-small {
+.value-input {
   font-family: var(--font-code);
   font-size: 87.5%;
   line-height: inherit;

@@ -250,6 +250,7 @@ label[for="main-menu"]:hover svg {
 
 .card-tag {
   color: var(--theme-color);
+  bottom: 0;
 }
 
 .card-grid h2 {

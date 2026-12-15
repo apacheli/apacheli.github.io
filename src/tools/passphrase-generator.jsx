@@ -1,4 +1,5 @@
-import { Container, Range, Result, Row } from "../components/tool.jsx";
+import { md } from "../components/markdown.jsx";
+import { Container, Checkbox, Range, Result, Row } from "../components/tool.jsx";
 
 export const meta = {
   title: "Passphrase Generator",
@@ -12,7 +13,16 @@ export default () => (
   <>
     <Container>
       <h1>Passphrase Generator</h1>
-      <Result id="result" placeholder="placeholder" />
+      <div class="markdown">
+        {md(
+          "Passphrases are easy to remember and hard for a computer to guess. Best used for your master password or for your Wi-Fi password.",
+        )}
+      </div>
+      <Result id="result" placeholder="..." />
+      <div class="margin">
+        <Checkbox id="cap" label="Capitalze Words" />
+        <Checkbox id="sep" label="No Separator" />
+      </div>
       <Range id="range" min={1} max={16} value={4} />
       <Row>
         <button id="generate-passphrase">Generate Passphrase</button>

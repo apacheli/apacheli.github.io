@@ -148,7 +148,7 @@ const Heading = (level) => {
   };
 };
 
-const renderMarkdown = (content) =>
+const md = (content) =>
   Bun.markdown.react(
     content,
     {
@@ -164,4 +164,4 @@ const renderMarkdown = (content) =>
     },
   );
 
-export { Blockquote, Code, ExternalLink, Heading, Link, renderMarkdown };
+export { Blockquote, Code, ExternalLink, Heading, Link, md };

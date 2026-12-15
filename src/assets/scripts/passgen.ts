@@ -92,7 +92,7 @@ function generatePassphrase(opts: GeneratePassphraseOptions) {
   for (let i = 0; i < opts.len; i++) {
     arr[i] = getRandomIndex(words);
   }
-  return arr.join("-");
+  return arr;
 }
 
 const highlightTable: Record<string, string> = {

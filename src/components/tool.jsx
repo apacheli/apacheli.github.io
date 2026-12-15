@@ -12,7 +12,7 @@ const Checkbox = ({ label, ...props }) => {
 };
 
 const Result = ({ id, placeholder }) => (
-  <p id={id} class="container result">
+  <p id={id} class="result">
     {placeholder}
   </p>
 );
@@ -21,7 +21,7 @@ const Range = ({ id, value, ...props }) => {
   return (
     <div class="margin row">
       <input type="range" id={id} value={value} {...props} />
-      <input type="text" class="container result-small" id={`${id}-result`} value={value} />
+      <input type="text" class="value-input" id={`${id}-result`} value={value} />
     </div>
   );
 };

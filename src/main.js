@@ -7,7 +7,7 @@ import js from "bluejay/lib/plugins/js.js";
 import jsx from "bluejay/lib/plugins/jsx.js";
 import markdown from "bluejay/lib/plugins/markdown.js";
 
-import { renderMarkdown } from "./components/markdown.jsx";
+import { md } from "./components/markdown.jsx";
 import BlogLayout from "./layouts/blog.jsx";
 import PageLayout from "./layouts/page.jsx";
 import MarkdownLayout from "./layouts/markdown.jsx";
@@ -55,7 +55,7 @@ export default {
     }),
     jsx(),
     markdown({
-      parse: renderMarkdown,
+      parse: md,
     }),
     (app) => {
       app.posts = app.files.filter((f) => f.meta?.type === "blog");

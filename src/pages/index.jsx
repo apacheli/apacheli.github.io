@@ -38,6 +38,12 @@ const projects = [
     url: "https://github.com/apacheli/apachebot",
     language: "Python",
   },
+  {
+    title: "lowdark",
+    description: "A super-fast, lexical code highlighter.",
+    url: "https://github.com/apacheli/lowdark",
+    language: "TypeScript",
+  },
 ];
 
 const Project = (project) => {
